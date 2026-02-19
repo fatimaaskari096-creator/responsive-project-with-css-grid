@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fatima's project</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="style/responsive-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ==================
+             HEADER
+    ================== -->
+    <header>
+      <nav>
+        <div class="company-logo">
+          <h1>SHOP.CO</h1>
+        </div>
+        <ul class="nav-list">
+          <li>
+            <a href="#A">Shop<i class="fas fa-angle-down"></i></a>
+          </li>
+          <li><a href="#B">On Sale</a></li>
+          <li><a href="#C">Arrivals</a></li>
+          <li><a href="#D">Brands</a></li>
+        </ul>
+        <div class="search-box">
+          <i class="fas fa-search search-input"></i>
+          <input
+            class="search-input"
+            type="search"
+            name=""
+            id=""
+            placeholder="Search for products..."
+          />
+        </div>
+        <div class="nav-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <i class="far fa-user-circle"></i>
+        </div>
+      </nav>
+      <hr />
+    </header>
+    <!-- ======================
+             ASIDE
+    ===================== -->
+    <aside>
+      <div class="menu">
+        <p>Home <i class="fas fa-angle-right"></i></p>
+        <p>Casual</p>
+      </div>
+      <div class="menu-item-container">
+        <div class="menu-item">
+          <div class="menu-header">
+            <h1>Filters</h1>
+            <img src="./images/Frame.png" alt="" />
+          </div>
+          <hr />
+
+          <div class="menu-list" id="A">
+            <div>
+              <ul class="menu-list-1">
+                <li>T-shirts</li>
+                <li>Shorts</li>
+                <li>Shirts</li>
+                <li>Hoodie</li>
+                <li>Jeans</li>
+              </ul>
+            </div>
+            <div>
+              <ul class="list-icon">
+                <li><i class="fas fa-angle-right"></i></li>
+                <li><i class="fas fa-angle-right"></i></li>
+                <li><i class="fas fa-angle-right"></i></li>
+                <li><i class="fas fa-angle-right"></i></li>
+                <li><i class="fas fa-angle-right"></i></li>
+              </ul>
+            </div>
+          </div>
+          <hr />
+        </div>
+
+        <div class="price-container" id="B">
+          <div class="price-header">
+            <h1>Price</h1>
+            <i class="fa-solid fa-angle-up"></i>
+          </div>
+          <div class="price-dots">
+            <div class="dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="price">
+              <p>$50</p>
+              <p>$200</p>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="color-container" id="C">
+          <div class="color-header">
+            <h1>Colors</h1>
+            <i class="fa-solid fa-angle-up"></i>
+          </div>
+          <div class="color-item">
+            <div class="color-1">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="color-2">
+              <span><i class="fa-solid fa-check"></i></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <!-- ----------------------
+                 SIZE
+        --------------------- -->
+        <div class="size-container">
+          <div class="size-header">
+            <h1>Size</h1>
+            <i class="fa-solid fa-angle-up"></i>
+          </div>
+          <div class="size-item">
+            <div class="item-1">
+              <span>XX-Small</span>
+              <span>X-Small</span>
+            </div>
+            <div class="item-2">
+              <span>Small</span>
+              <span>Medium</span>
+            </div>
+            <div class="item-3">
+              <span>Large</span>
+              <span>X-Large</span>
+            </div>
+            <div class="item-4">
+              <span>XX-Large</span>
+              <span>3X-Large</span>
+            </div>
+
+            <div class="item-5">
+              <span>4X-Large</span>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <!-- ----------------------
+               STYLE
+        ---------------------- -->
+        <div class="style-container">
+          <div class="style-header">
+            <h1>Dress Style</h1>
+            <i class="fa-solid fa-angle-up"></i>
+          </div>
+          <div class="style-item-1">
+            <p>Casual</p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+          <div class="style-item-2">
+            <p>Formal</p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+          <div class="style-item-3">
+            <p>Party</p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+          <div class="style-item-4">
+            <p>Gym</p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+          <div class="btn-style">
+            <button>Apply Filter</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <!-- =======================
+             MAIN
+    ======================= -->
+    <main>
+      <section class="products-container">
+        <div class="products-header">
+          <h1>Casual</h1>
+          <div>
+            <p>Showing 1-10 of 100 Products</p>
+            <p>
+              Sort by:
+              <span>Most Popular<i class="fas fa-angle-down"></i></span>
+            </p>
+          </div>
+        </div>
+
+        <!-- -----------------------
+             GRID-1
+        ---------------------- -->
+        <div class="products-item-container" id="D">
+          <div class="card-1">
+            <img src="./images/cloth-1.png" alt="" />
+            <p>Gradient Graphic T-shirt</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+              3.5/ <span class="num-1"> 5</span>
+            </span>
+            <span class="dollor">$145</span>
+          </div>
+
+          <div class="card-2">
+            <img src="./images/cloth-2.png" alt="" />
+            <p>Polo with Tipping Details</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+              4.5/ <span class="num-1">5</span>
+            </span>
+            <span class="dollor">$180</span>
+          </div>
+
+          <div class="card-3">
+            <img src="./images/cloth-3.png" alt="" />
+            <p>Black Striped T-shirt</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              5.0/ <span class="num-1">5</span>
+            </span>
+            <span class="dollor-container">
+              <span class="dollor">$145</span>
+              <span class="dollor-2"><del>$150</del></span>
+              <span class="Percentage">-30%</span>
+            </span>
+          </div>
+
+          <!-- -----------------------
+             GRID-2
+           ---------------------- -->
+
+          <div class="card-4">
+            <img src="./images/cloth-4.png" alt="" />
+            <p>SKINNY FIT JEANS</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+              3.5/<span class="num-1">5</span>
+            </span>
+            <span class="dollor-container">
+              <span class="dollor">3.5/5</span>
+              <span class="dollor-2"><del>$260</del></span>
+              <span class="Percentage">-20%</span>
+            </span>
+          </div>
+
+          <div class="card-5">
+            <img src="./images/cloth-5.png" alt="" />
+            <p>CHECKERED SHIRT</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+              4.5/<span class="num-1">5</span>
+            </span>
+            <span class="dollor">$180</span>
+          </div>
+          <div class="card-6">
+            <img src="./images/cloth-6.png" alt="" />
+            <p>SLEEVE STRIPED T-SHIRT</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+              4.5/<span class="num-1">5</span>
+            </span>
+            <span class="dollor-container">
+              <span class="dollor">$130</span>
+              <span class="dollor-2"><del>$160</del></span>
+              <span class="Percentage">-30%</span>
+            </span>
+          </div>
+
+          <!-- -----------------------
+                 GRID-3
+            ---------------------- -->
+
+          <div class="card-7">
+            <img src="./images/cloth-7.png" alt="" />
+            <p>VERTICAL STRIPED SHIRT</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              5.0/<span class="num-1">5</span>
+            </span>
+            <span class="dollor-container">
+              <span class="dollor">$212</span>
+              <span class="dollor-2"><del>$232</del></span>
+              <span class="Percentage">-20%</span>
+            </span>
+          </div>
+
+          <div class="card-8">
+            <img src="./images/cloth-8.png" alt="" />
+            <p>COURAGE GRAPHIC T-SHIRT</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              4.0/<span class="num-1">5</span>
+            </span>
+            <span class="dollor">$145</span>
+          </div>
+
+          <div class="card-9">
+            <img src="./images/cloth-9.png" alt="" />
+            <p>LOOSE FIT BERMUDA SHORTS</p>
+            <span>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              3.0/<span class="num-1">5</span>
+            </span>
+            <span class="dollor">$80</span>
+          </div>
+        </div>
+        <hr />
+
+        <!-- ======================
+            PAGE-NUMBER
+           ====================== -->
+        <div class="page-number">
+          <div class="page-btn">
+            <button><i class="fa-solid fa-arrow-left"></i>Previous</button>
+          </div>
+          <div class="page-item">
+            <div class="page-1">1</div>
+            <div>2</div>
+            <div>3</div>
+            <div class="page-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div>8</div>
+            <div>9</div>
+            <div>10</div>
+          </div>
+          <div class="page-btn">
+            <button>Next<i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =======================
+         FOOTER
+    ====================== -->
+    <footer>
+      <section class="footer-hero">
+      <div class="footer-header">
+        <div class="footer-title">
+          <h1>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h1>
+        </div>
+        <div class="footer-register">
+          <div class="footer-input">
+            <i class="fa-regular fa-envelope"></i
+            ><input
+              class="input-box"
+              type="email"
+              placeholder="Enter your email address"
+            />
+          </div>
+          <div class="footer-btn"><button>Subscribe to Newsletter</button></div>
+        </div>
+      </div>
+
+      <div class="footer-lists">
+        <div class="footer-logo">
+          <h1>SHOP.CO</h1>
+          <p>
+            We have clothes that suits your style and which you're proud to
+            wear. From women to men.
+          </p>
+          <div class="footer-icons">
+            <div class="footer-icon-1">
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+            <div class="footer-icon-2">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="footer-icon-3">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="footer-icon-4"><i class="fa-brands fa-github"></i></div>
+          </div>
+        </div>
+        <div class="footer-list-1">
+          <ul>
+            <li>Company</li>
+            <li>About</li>
+            <li>Featuers</li>
+            <li>Work</li>
+            <li>Career</li>
+          </ul>
+        </div>
+        <div class="footer-list-2">
+          <ul>
+            <li>Help</li>
+            <li>Customer Support</li>
+            <li>Delivery Details</li>
+            <li>Terms & Condition</li>
+            <li>Privacy policy</li>
+          </ul>
+        </div>
+        <div class="footer-list-3">
+          <ul>
+            <li>FAQ</li>
+            <li>Acount</li>
+            <li>Manage Deliveries</li>
+            <li>Orders</li>
+            <li>Payments</li>
+          </ul>
+        </div>
+        <div class="footer-list-4">
+          <ul>
+            <li>Resources</li>
+            <li>Free eBooks</li>
+            <li>Development Tutorial</li>
+            <li>How to - Blog</li>
+            <li>Youtube playlist</li>
+          </ul>
+        </div>
+      </div>
+      </section>
+      <hr />
+      <div class="footer-logo-img">
+        <div>
+          <p>Shop.co © 2000-2023, All Rights Reserved</p>
+        </div>
+        <div class="footer-img">
+          <div><img src="./images/Visa.png" alt="" /></div>
+          <div><img src="./images/Mastercard.png" alt="" /></div>
+          <div><img src="./images/Paypal.png" alt="" /></div>
+          <div><img src="./images/Pay.png" alt="" /></div>
+          <div><img src="./images/G Pay.png" alt="" /></div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
